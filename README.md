@@ -22,5 +22,9 @@ python object_detection.py
 ```
 3. Press 'q' to quit the window.
 
+## Output:
+
+![alt text](<output/Screenshot 2025-11-13 100811.png>)
+![alt text](<output/Screenshot 2025-11-13 100825.png>)
 ## Author
 Bharath Raj
